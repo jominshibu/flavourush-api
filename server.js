@@ -99,7 +99,7 @@ async function ensureWalletClass() {
       body: JSON.stringify({
         id: CLASS_ID, issuerName: 'FLAVOURUSH', programName: 'FLAVOURUSH Rewards',
         programLogo: { sourceUri: { uri: LOGO }, contentDescription: { defaultValue: { language: 'en-GB', value: 'FLAVOURUSH logo' } } },
-        hexBackgroundColor: '#111111', reviewStatus: 'UNDER_REVIEW'
+        hexBackgroundColor: '#c42a08', reviewStatus: 'UNDER_REVIEW'
       })
     });
     console.log('Wallet class create status:', c.status);
